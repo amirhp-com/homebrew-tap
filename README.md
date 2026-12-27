@@ -7,4 +7,4 @@
 
 | Formula | Install |
 |---|---|
-| [pdrclone](https://github.com/blackswandevcom/rclone) (rClone sync service and CLI, macOS and Linux) | `brew install amirhp-com/tap/pdrclone` |
+| [bsrclone](https://github.com/blackswandevcom/rclone) (rClone sync service and CLI, macOS and Linux) | `brew install amirhp-com/tap/bsrclone` |
