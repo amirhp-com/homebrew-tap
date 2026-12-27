@@ -1,6 +1,6 @@
 cask "rclone" do
-  version "1.0.0-beta.19"
-  sha256 "69097c472cdff9f3783b2ab605c4edee7292f1c65dc1eae885b4b126f1ca6741"
+  version "1.0.0-beta.20"
+  sha256 "0e65cd9c73826b53459dc37a1d48da055775afe9a004b333b70dbf3ea4a65199"
 
   url "https://github.com/blackswandevcom/rclone/releases/download/v#{version}/BlackSwanDev-rClone.dmg"
   name "BlackSwanDev rClone"
@@ -18,17 +18,17 @@ cask "rclone" do
   app "BlackSwanDev-rClone.app"
   binary "#{appdir}/BlackSwanDev-rClone.app/Contents/MacOS/bsrclone"
 
-  uninstall quit:      "com.pigmentdev.rclone",
-            launchctl: "com.pigmentdev.rclone.daemon"
+  uninstall quit:      "com.blackswandev.rclone",
+            launchctl: "com.blackswandev.rclone.daemon"
 
   zap trash: [
-    "~/Library/Application Support/PigmentDev rClone",
-    "~/Library/Caches/com.pigmentdev.rclone*",
-    "~/Library/HTTPStorages/com.pigmentdev.rclone*",
-    "~/Library/LaunchAgents/com.pigmentdev.rclone*.plist",
-    "~/Library/Logs/PigmentDev rClone",
-    "~/Library/Preferences/com.pigmentdev.rclone*.plist",
-    "~/Library/Saved Application State/com.pigmentdev.rclone.savedState",
+    "~/Library/Application Support/BlackSwanDev rClone",
+    "~/Library/Caches/com.blackswandev.rclone*",
+    "~/Library/HTTPStorages/com.blackswandev.rclone*",
+    "~/Library/LaunchAgents/com.blackswandev.rclone*.plist",
+    "~/Library/Logs/BlackSwanDev rClone",
+    "~/Library/Preferences/com.blackswandev.rclone*.plist",
+    "~/Library/Saved Application State/com.blackswandev.rclone.savedState",
   ]
 
   caveats <<~EOS
